@@ -13,7 +13,7 @@ const Services = () => {
   return (
     <main className="layer-base section">
       <div className="container">
-        <h1 className="hero-title" style={{ fontSize: '4rem', marginBottom: '4rem' }}>SERVICES</h1>
+        <h1 className="hero-title page-title">SERVICES</h1>
         <div className="grid">
           {services.map((s, i) => (
             <Link key={i} to={`/service/${i}`} className="card layer-low" style={{ padding: '0', overflow: 'hidden', display: 'block', textDecoration: 'none', color: 'inherit' }}>

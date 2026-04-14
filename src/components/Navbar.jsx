@@ -12,7 +12,7 @@ const Navbar = () => {
           MON_SPACE
         </Link>
         
-        <div className={`nav-links ${isOpen ? 'open' : ''}`}>
+        <div className={`nav-links ${isOpen ? 'open' : ''}`} onClick={() => setIsOpen(false)}>
           <NavLink to="/" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>Home</NavLink>
           <NavLink to="/about" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>About</NavLink>
           <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>Services</NavLink>
@@ -20,7 +20,7 @@ const Navbar = () => {
           <NavLink to="/contact" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>Contact</NavLink>
         </div>
 
-        <button className="mobile-menu-btn" onClick={() => setIsOpen(!isOpen)}>
+        <button className="mobile-menu-btn" aria-label="Toggle menu" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <HiX size={24} /> : <HiMenu size={24} />}
         </button>
       </div>

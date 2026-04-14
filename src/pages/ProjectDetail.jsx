@@ -23,15 +23,15 @@ const ProjectDetail = () => {
         <HiArrowNarrowLeft /> BACK TO GALLERY
       </Link>
 
-      <div className="grid" style={{ gridTemplateColumns: '1.2fr 0.8fr', gap: '5rem', alignItems: 'start' }}>
+      <div className="detail-grid">
         <div>
-          <h1 className="hero-title" style={{ fontSize: '5rem', marginBottom: '2rem' }}>{project.title}</h1>
+          <h1 className="hero-title page-title">{project.title}</h1>
           <img 
             src={`${project.img}?auto=format&fit=crop&q=80&w=1200`} 
             alt={project.title} 
-            style={{ width: '100%', height: '700px', objectFit: 'cover', marginBottom: '4rem' }}
+            className="detail-image"
           />
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
+          <div className="grid-2" style={{ gap: '4rem' }}>
             <div>
               <h3 className="card-title">PROJECT SPECS</h3>
               <ul style={{ listStyle: 'none', marginTop: '2rem' }}>
@@ -53,7 +53,7 @@ const ProjectDetail = () => {
           </div>
         </div>
 
-        <div className="layer-low" style={{ padding: '3rem', position: 'sticky', top: '120px' }}>
+        <div className="sidebar layer-low">
           <h3 className="card-title" style={{ marginBottom: '2rem' }}>DETAILS</h3>
           <div style={{ marginBottom: '2rem' }}>
             <span style={{ display: 'block', fontSize: '0.75rem', fontWeight: 700, opacity: 0.5, letterSpacing: '2px' }}>CATEGORY</span>

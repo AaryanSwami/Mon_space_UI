@@ -20,18 +20,18 @@ const ServiceDetail = () => {
         <HiArrowNarrowLeft /> BACK TO SERVICES
       </Link>
 
-      <div style={{ display: 'flex', gap: '5rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
-        <div style={{ flex: '1 1 600px' }}>
-          <h1 className="hero-title" style={{ fontSize: '5rem', marginBottom: '1.5rem' }}>{service.title}</h1>
-          <p style={{ fontSize: '1.5rem', opacity: 0.6, marginBottom: '4rem' }}>{service.subtitle}</p>
+      <div className="detail-grid">
+        <div>
+          <h1 className="hero-title page-title">{service.title}</h1>
+          <p style={{ fontSize: 'clamp(1rem, 3vw, 1.5rem)', opacity: 0.6, marginBottom: '2rem' }}>{service.subtitle}</p>
           <img 
             src={`${service.img}?auto=format&fit=crop&q=80&w=1200`} 
             alt={service.title} 
-            style={{ width: '100%', height: '600px', objectFit: 'cover', marginBottom: '4rem' }}
+            className="detail-image"
           />
         </div>
         
-        <div style={{ flex: '1 1 350px', background: 'var(--surface-low)', padding: '4rem' }}>
+        <div className="sidebar layer-low" style={{ padding: '4rem' }}>
           <h3 className="card-title" style={{ marginBottom: '2.5rem' }}>APPROACH</h3>
           <div style={{ marginBottom: '3rem' }}>
             <span style={{ fontSize: '0.75rem', fontWeight: 700, opacity: 0.5, display: 'block', marginBottom: '1rem' }}>01 / DISCOVERY</span>

@@ -12,24 +12,12 @@ const Home = () => (
           Explore Projects <HiArrowNarrowRight size={18} style={{ marginLeft: '8px' }} />
         </Link>
       </div>
-      <div className="hero-image-dec" style={{ 
-        position: 'absolute', 
-        right: '0', 
-        top: '0', 
-        width: '45%', 
-        height: '100%', 
-        zIndex: 1, 
-        display: 'flex', 
-        alignItems: 'center', 
-        justifyContent: 'center', 
-        overflow: 'hidden' 
-      }}>
+      <div className="hero-image-dec">
         <img 
           src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" 
           alt="Brutalist Architecture" 
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
         />
-        <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: '40px solid var(--background)', pointerEvents: 'none' }}></div>
+        <div className="hero-image-border"></div>
       </div>
     </section>
 
@@ -54,18 +42,17 @@ const Home = () => (
     </section>
 
     <section className="section container">
-      <div style={{ display: 'flex', gap: '3rem', flexWrap: 'wrap', alignItems: 'center' }}>
-        <div style={{ flex: '1 1 500px' }}>
+      <div className="feature-section">
+        <div className="feature-image">
           <img 
             src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0" 
             alt="Architecture detail" 
-            style={{ width: '100%', height: '600px', objectFit: 'cover' }}
           />
         </div>
-        <div style={{ flex: '1 1 400px' }}>
-          <h2 className="hero-title" style={{ fontSize: '3rem' }}>BEYOND THE BOX</h2>
-          <p style={{ fontSize: '1.2rem', margin: '2rem 0' }}>Mon_space is more than an architectural firm. We are curators of space, designing environments that breathe and interactions that resonate.</p>
-          <Link to="/about" style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--secondary)', fontWeight: 700, textDecoration: 'none' }}>
+        <div className="feature-content">
+          <h2 className="hero-title feature-title">BEYOND THE BOX</h2>
+          <p className="feature-description">Mon_space is more than an architectural firm. We are curators of space, designing environments that breathe and interactions that resonate.</p>
+          <Link to="/about" className="feature-link">
             READ OUR STORY <HiChevronRight size={20} />
           </Link>
         </div>

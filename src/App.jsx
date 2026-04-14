@@ -17,7 +17,7 @@ import ServiceDetail from './pages/ServiceDetail';
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Mon_space_UI">
       <div className="app-wrapper">
         <Navbar />
         <Routes>
